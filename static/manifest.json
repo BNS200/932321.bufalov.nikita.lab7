@@ -1,0 +1,26 @@
+{
+  "name": "Буфалов Никита — Кулинарный блог",
+  "short_name": "CookBlog",
+  "description": "Блог о еде: рецепты, ингредиенты, заметки.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5e9da",
+  "theme_color": "#c96f4a",
+  "orientation": "portrait",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/static/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
